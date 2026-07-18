@@ -40,9 +40,9 @@ I am Samuele Giovanni Leoni, a student at Brigham Young University-Idaho pursuin
 
 ## GitHub Statistics
 
-![Samuele's GitHub stats](https://github-readme-stats.vercel.app/api?username=samuele-leoni&show_icons=true&theme=transparent)
+![Samuele's GitHub stats](https://github-stats-extended.vercel.app/api?username=samuele-leoni)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=samuele-leoni&layout=compact&theme=transparent)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=samuele-leoni&langs_count=4)
 
 ## Let's Connect
 
